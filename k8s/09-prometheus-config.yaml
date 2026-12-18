@@ -10,6 +10,16 @@ data:
         static_configs:
           - targets:
               - backend.bookstore.svc.cluster.local:3000
+
+      - job_name: kubernetes-cadvisor
+        scheme: https
+        metrics_path: /api/v1/nodes/minikube/proxy/metrics/cadvisor
+        bearer_token_file: /var/run/secrets/kubernetes.io/serviceaccount/token
+        tls_config:
+          ca_file: /var/run/secrets/kubernetes.io/serviceaccount/ca.crt
+        static_configs:
+          - targets:
+              - kubernetes.default.svc:443
 kind: ConfigMap
 metadata:
   name: prometheus-config
