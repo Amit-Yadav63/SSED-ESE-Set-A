@@ -213,3 +213,8 @@ An example error-rate expression, if the relevant metric labels are available:
 ---
 
 Best of Luck
+
+## Docker Hub Images
+
+- Backend: https://hub.docker.com/r/amit3506/bookstore-backend (tag: 1.0)
+- Frontend: https://hub.docker.com/r/amit3506/bookstore-frontend (tag: 1.1)
